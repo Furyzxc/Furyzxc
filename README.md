@@ -1,4 +1,4 @@
-Serhii Ananiev.
+## Serhii Ananiev.
 
 3rd-year **Computer Science** student at **Dublin City University** (First Class Honours, Year 2), seeking a **Software Engineering internship**.
 
