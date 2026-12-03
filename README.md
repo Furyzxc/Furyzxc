@@ -1,3 +1,5 @@
+Serhii Ananiev.
+
 3rd-year **Computer Science** student at **Dublin City University** (First Class Honours, Year 2), seeking a **Software Engineering internship**.
 
 I taught myself front-end development and build React/Redux apps. I also led a 5-person team through a 5-week sprint using Git and GitHub.
